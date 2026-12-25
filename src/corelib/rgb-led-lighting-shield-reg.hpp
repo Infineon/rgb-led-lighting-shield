@@ -76,8 +76,8 @@ enum ReadCommands_t{
 
      DIRECTACCESS_READ          = 0x90U,    /**< Read directly from register */
      DIRECTACCESS_MOVE   	    = 0x91U,    /**< Move register */    
-     DIRECTACCESS_AND           = 0x92U,    /**< Logic AND with send data */
-     DIRECTACCESS_OR            = 0x93U     /**< Logic OR with send data */
+     DIRECTACCESS_AND           = 0x92U,    /**< Logic AND with sent data */
+     DIRECTACCESS_OR            = 0x93U     /**< Logic OR with sent data */
 };
 
 /**

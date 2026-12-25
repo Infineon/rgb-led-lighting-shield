@@ -29,7 +29,7 @@ namespace rgbShield
         INTF_ERROR      = -1,               /**< Interface error */
         RESET_ERROR     = -2,               /**< Reset error */
         POWER12V_ERROR  = -3,               /**< IR Power error */
-        TEMP_ERROR      = -4,               /**< Temperature excedded error */
+        TEMP_ERROR      = -4,               /**< Temperature exceeded error */
         COMM_ERROR      = -5,               /**< Serial comm. interface error */
         REG_ERROR       = -6,               /**< Register operation error */ 
         INVALID_FUNC_STATUS_ERROR = -7,     /**< Function not supported for current status error */

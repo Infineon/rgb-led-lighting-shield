@@ -312,7 +312,7 @@ Error_t RGBShield::setWalkTime(uint16_t wTime){
 /**
  * @brief Save the current parameters
  * 
- * @details This functions is used to save the current parameters to the
+ * @details This function is used to save the current parameters to the
  * flash memory of the board. It can be called if the current settings
  * should be saved for the future.
  * 

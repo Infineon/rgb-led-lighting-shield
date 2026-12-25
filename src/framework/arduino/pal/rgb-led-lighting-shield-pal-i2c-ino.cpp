@@ -12,7 +12,7 @@
 #if (RGB_LED_LIGHTING_SHIELD_FRAMEWORK == RGB_LED_LIGHTING_SHIELD_FRMWK_ARDUINO)
 
 /**
- * @brief Constructor of the IC2-Class for Arduino
+ * @brief Constructor of the I2C-Class for Arduino
  * 
  * @details This is the default constructor of the I2C-Class for Arduino.
  * It is getting a pointer to the TwoWire-Class.
@@ -105,7 +105,7 @@ Error_t I2CPALIno::deinit()
 /**
  * @brief Read several bytes from the slave via I2C
  * 
- * @details This functions is used to read from a slave on the I2C bus. It needs the
+ * @details This function is used to read from a slave on the I2C bus. It needs the
  * address of the slave, the required command (see rgb-led-lighting-shield-reg.hpp), a pointer to the
  * data buffer, where the received data is stored and the length of the data buffer that should be sent.
  * 
@@ -151,9 +151,9 @@ Error_t I2CPALIno::read(uint16_t addr, uint8_t command, uint16_t *data, uint16_t
 }
 
 /**
- * @brief Read two byte (an unsigned int16) from the I2C slave
+ * @brief Read two bytes (an unsigned int16) from the I2C slave
  * 
- * @details This function is used to read two byte from the I2C slave. It requires the
+ * @details This function is used to read two bytes from the I2C slave. It requires the
  * address of the slave, the command of what should be read (see rgb-led-lighting-shield-reg.hpp)
  * and a pointer to an uint16 variable where the received data is stored.
  * 
@@ -196,7 +196,7 @@ Error_t I2CPALIno::read(uint16_t addr, uint8_t command, uint16_t *data)
 /**
  * @brief Write several bytes to the I2C slave
  * 
- * @details This functions is used to write several bytes to an I2C slave.
+ * @details This function is used to write several bytes to an I2C slave.
  * It needs the address of the I2C slave, the write command (see rgb-led-lighting-shield-reg.hpp),
  * the pointer to data buffer which should be sent and the length of the data buffer.
  * 

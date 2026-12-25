@@ -64,7 +64,7 @@ class RGBShield
 		uint16_t _blueInt;          /**< Variable to store the intensity for the blue channel */
 		uint16_t _fadeTime;         /**< Variable to store the fadetime */
 		uint16_t _walk;             /**< Variable to store the walktime */
-		uint16_t _brightness;       /**< Variable to store the _brightness */
+		uint16_t _brightness;       /**< Variable to store the brightness */
 };
 
 /**
